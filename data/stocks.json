@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T19:47:18.830Z",
+  "updated": "2026-11-30T05:00:16.574Z",
   "stocks": [
     {
       "symbol": "^GSPC",
@@ -29,9 +29,9 @@
       "symbol": "^TWII",
       "name": "台灣加權",
       "short": "TWI",
-      "price": 39308.08,
-      "change": 156.27,
-      "changePct": 0.4
+      "price": 41121.81,
+      "change": 1813.73,
+      "changePct": 4.61
     }
   ]
 }
