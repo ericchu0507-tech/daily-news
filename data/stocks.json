@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-04T12:01:15.996Z",
+  "updated": "2026-12-04T20:07:55.718Z",
   "stocks": [
     {
       "symbol": "^GSPC",
       "name": "S&P 500",
       "short": "SPX",
-      "price": 7405.98,
-      "change": 4.72,
-      "changePct": 0.06
+      "price": 7281.41,
+      "change": -124.57,
+      "changePct": -1.68
     },
     {
       "symbol": "^IXIC",
       "name": "NASDAQ",
       "short": "NDQ",
-      "price": 24773.02,
-      "change": 84.01,
-      "changePct": 0.34
+      "price": 24106.18,
+      "change": -666.84,
+      "changePct": -2.69
     },
     {
       "symbol": "^DJI",
       "name": "道瓊",
       "short": "DJI",
-      "price": 51156.87,
-      "change": -100.45,
-      "changePct": -0.2
+      "price": 50726.24,
+      "change": -430.63,
+      "changePct": -0.84
     },
     {
       "symbol": "^TWII",
       "name": "台灣加權",
       "short": "TWI",
-      "price": 40963.46,
-      "change": -1079.63,
-      "changePct": -2.57
+      "price": 42043.09,
+      "change": 791.08,
+      "changePct": 1.92
     }
   ]
 }
