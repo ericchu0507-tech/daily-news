@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T04:48:52.374Z",
+  "updated": "2026-12-13T03:34:22.872Z",
   "stocks": [
     {
       "symbol": "^GSPC",
@@ -21,8 +21,8 @@
       "symbol": "^DJI",
       "name": "道瓊",
       "short": "DJI",
-      "price": 48993.9,
-      "change": -154.69,
+      "price": 48993.88,
+      "change": -154.71,
       "changePct": -0.31
     },
     {
